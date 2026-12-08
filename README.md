@@ -11,6 +11,8 @@
   <img src="https://img.shields.io/badge/C%23-.NET%2010-512BD4.svg?logo=dotnet&logoColor=white" alt="C# and .NET">
   <img src="https://img.shields.io/badge/Azure-Functions%20%C2%B7%20Service%20Bus-0078D4.svg?logo=microsoftazure&logoColor=white" alt="Azure">
   <img src="https://img.shields.io/badge/Terraform%20%2B%20Bicep-IaC-844FBA.svg?logo=terraform&logoColor=white" alt="Terraform and Bicep">
+  <a href="https://www.linkedin.com/in/szymon-rozek-2455b4156/"><img src="https://img.shields.io/badge/LinkedIn-Szymon%20Ro%C5%BCek-0A66C2.svg?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://x.com/szymon_rozek"><img src="https://img.shields.io/badge/X-@szymon__rozek-000000.svg?logo=x&logoColor=white" alt="X"></a>
   <a href="https://github.com/rozekszymon/claude-skills/stargazers"><img src="https://img.shields.io/github/stars/rozekszymon/claude-skills?style=flat&color=674AFC" alt="GitHub stars"></a>
 </p>
 
@@ -158,5 +160,6 @@ Made with ❤️ by **Szymon Rożek**, .NET and Azure integration engineer. I bu
 living and write these skills from that work, in public.
 
 - X: [@szymon_rozek](https://x.com/szymon_rozek)
+- LinkedIn: [Szymon Rożek](https://www.linkedin.com/in/szymon-rozek-2455b4156/)
 - GitHub: [@rozekszymon](https://github.com/rozekszymon)
 - Azure modules and pipelines these skills describe: [azure-integration-platform](https://github.com/rozekszymon/azure-integration-platform)
