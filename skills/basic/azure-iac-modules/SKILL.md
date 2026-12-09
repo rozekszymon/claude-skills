@@ -37,6 +37,13 @@ A **naming** module produces every name from workload, environment and app (`rg-
 - New identities: `principal_type = "ServicePrincipal"` (Bicep `principalType`), and in Terraform
   `skip_service_principal_aad_check = true`. Bicep role assignment names: `guid(scope.id, principalId, roleId)`.
 - Use built-in role definition **IDs** from one shared list, not display names.
+- Keep that list as the **role catalogue** (one JSON file for Terraform and Bicep) and treat it as the allow-list:
+  the pipeline identity gets *Role Based Access Control Administrator* only with Microsoft's
+  [Constrain roles and principal types](https://learn.microsoft.com/en-us/azure/role-based-access-control/delegate-role-assignments-examples#example-constrain-roles-and-principal-types)
+  condition built from it (add **and** remove, `Group` and `ServicePrincipal` only). Every module that assigns
+  roles checks the role and `principal_type` against the catalogue in a `precondition` (Bicep: `@allowed`), so a
+  wrong role fails at plan. A new role goes into the catalogue, then the condition is rebuilt. Never put roles that
+  can grant roles (Owner, User Access Administrator, RBAC Administrator) in it.
 
 ## 4. Service-specific choices made at creation
 
