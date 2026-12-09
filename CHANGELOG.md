@@ -4,6 +4,9 @@ All notable changes to this repository. Versions follow [Semantic Versioning](ht
 
 ## Unreleased
 
+- `azure-iac-modules`: role catalogue as the allow-list for role assignments (Microsoft's *Constrain roles and
+  principal types* condition, `Group` and `ServicePrincipal` only, plan-time precondition, never roles that grant roles).
+
 ## 0.1.0 (2026-12-08)
 
 First public release: 9 basic and 3 composite skills for .NET and Azure work.
